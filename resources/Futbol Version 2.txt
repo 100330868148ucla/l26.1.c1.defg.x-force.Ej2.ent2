@@ -1,0 +1,22 @@
+Futbol Version 2:
+El club de fútbol requiere una aplicación para registrar los resultados de sus jornadas de temporada.
+Para cada Juego, se debe indicar el Resultado (donde 1 es Ganó y 0 es Perdió).
+El sistema debe permitir registrar múltiples Goleadores, capturando de cada uno su Nombre y la Cantidad de Goles anotados.
+Al finalizar la carga de todos los datos de la temporada, el sistema debe emitir:
+1. Récord Colectivo: La mayor cantidad de goles que el equipo anotó en un solo juego.
+2. Rendimiento del Equipo: * Porcentaje de juegos Ganados.y Porcentaje de juegos Perdidos.
+3. Mejor Jugador de la Temporada: El Nombre del jugador que registró la mayor cantidad de goles en la temporada.
+
+Datos de Prueba:
+•	Juego 1: Ganado (1)
+o	Jugador: ANA/Goles: 2,LUIS/Goles: 1
+•	Juego 2: Perdido (0)
+o	Jugador: ANA/ Goles: 1, JOSE/ Goles: 3
+•	Juego 3: Ganado (1)
+o	Jugador: LUIS/ Goles: 3
+
+Salida:
+Ganaste el 66.67% de los juegos
+Perdiste el 33.33% de los juegos
+Récord de goles en un juego: 4
+Mejor Goleador: LUIS (4 goles en total)
